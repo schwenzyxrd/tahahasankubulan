@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>THK — Taha Hasan Kubulan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="flag-bg" aria-hidden="true"></div>
+
+  <audio id="bgMusic" src="music.mp3" autoplay loop preload="auto"></audio>
+
+  <button class="music-toggle" id="musicToggle" type="button" aria-label="Müziği aç veya kapat">
+    <span class="music-dot"></span>
+    <span id="musicLabel">Müzik: Başlat</span>
+  </button>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark">THK</span>
+        <span class="brand-sub">U15 NATIONAL</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#hakkimda">Ben Hakkında</a>
+        <a href="#galeri">Galeri</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero container">
+      <div class="hero-content">
+        <div class="badge">
+          <span class="badge-dot"></span>
+          İsrail Milli Basketbol U15
+        </div>
+        <h1 class="hero-title">
+          TAHA HASAN<br />
+          <span>KUBULAN</span>
+        </h1>
+        <p class="hero-desc">
+          Parkede disiplin, saha dışında net bir duruş. İsrail U15 Milli Basketbol Takımı oyuncusu. Bu siteyi aslan Mehmet abimin yapay zekası ile sivri dokunuşları yaptı.
+        </p>
+        <div class="hero-actions">
+          <a href="#galeri" class="btn btn-primary">Fotoğrafları Gör</a>
+          <a href="#hakkimda" class="btn btn-ghost">Ben Hakkında</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-val">U15</span>
+            <span class="stat-label">Milli Takım</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-val">PRO</span>
+            <span class="stat-label">Basketbolcu</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-val">THK</span>
+            <span class="stat-label">Resmi Profil</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-frame">
+          <img src="WhatsApp%20Image%202026-12-18%20at%2017.33.28.jpeg" alt="Taha Hasan Kubulan" />
+          <div class="frame-tag">THK // U15</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="hakkimda" class="section container">
+      <div class="section-head">
+        <span class="section-kicker">PROFİL</span>
+        <h2 class="section-title">Ben Hakkında</h2>
+      </div>
+
+      <div class="about-grid">
+        <article class="about-card">
+          <div class="card-num">01</div>
+          <h3>Profesyonel Basketbolcuyum</h3>
+          <p>İsrail Milli Basketbol U15 kadrosunda aktif olarak forma giyiyorum. Her antrenman ve her maçta tempoyu yukarı çekmek önceliğim.</p>
+        </article>
+
+        <article class="about-card">
+          <div class="card-num">02</div>
+          <h3>Panel Sevmem</h3>
+          <p>Günah. Boş iş. Yapmayın ben panel sevmiyom</p>
+        </article>
+
+        <article class="about-card">
+          <div class="card-num">03</div>
+          <h3>Bora'dan Hoşlanıyorum</h3>
+          <p>Hayatımda özel bir yeri var; enerjisi ve varlığıyla saha dışındaki en büyük motivasyon kaynaklarımdan biri. Bora benim aşkım.</p>
+        </article>
+
+        <article class="about-card">
+          <div class="card-num">04</div>
+          <h3>En Sevdiğim Dayım Habil</h3>
+          <p>Aile bağları her şeyden önce gelir. Dayım Habil benim için hem destek hem de her zaman güvendiğim isimdir.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="galeri" class="section container">
+      <div class="section-head">
+        <span class="section-kicker">ARŞİV</span>
+        <h2 class="section-title">Fotoğraf Galerisi</h2>
+        <p class="section-sub">Büyütmek için herhangi bir fotoğrafa tıkla.</p>
+      </div>
+
+      <div class="gallery-grid" id="galleryGrid">
+        <button class="gallery-item" data-src="WhatsApp%20Image%202026-12-18%20at%2017.33.28.jpeg" data-caption="THK — 01">
+          <img src="WhatsApp%20Image%202026-12-18%20at%2017.33.28.jpeg" alt="Taha Hasan Kubulan fotoğraf 1" loading="lazy" />
+          <span class="gallery-overlay"><span>01</span></span>
+        </button>
+
+        <button class="gallery-item" data-src="WhatsApp%20Image%202026-12-18%20at%2017.33.28%20(1).jpeg" data-caption="THK — 02">
+          <img src="WhatsApp%20Image%202026-12-18%20at%2017.33.28%20(1).jpeg" alt="Taha Hasan Kubulan fotoğraf 2" loading="lazy" />
+          <span class="gallery-overlay"><span>02</span></span>
+        </button>
+
+        <button class="gallery-item" data-src="WhatsApp%20Image%202026-12-18%20at%2017.33.29.jpeg" data-caption="THK — 03">
+          <img src="WhatsApp%20Image%202026-12-18%20at%2017.33.29.jpeg" alt="Taha Hasan Kubulan fotoğraf 3" loading="lazy" />
+          <span class="gallery-overlay"><span>03</span></span>
+        </button>
+
+        <button class="gallery-item" data-src="WhatsApp%20Image%202026-12-18%20at%2017.33.29%20(1).jpeg" data-caption="THK — 04">
+          <img src="WhatsApp%20Image%202026-12-18%20at%2017.33.29%20(1).jpeg" alt="Taha Hasan Kubulan fotoğraf 4" loading="lazy" />
+          <span class="gallery-overlay"><span>04</span></span>
+        </button>
+
+        <button class="gallery-item" data-src="WhatsApp%20Image%202026-12-18%20at%2017.33.29%20(2).jpeg" data-caption="THK — 05">
+          <img src="WhatsApp%20Image%202026-12-18%20at%2017.33.29%20(2).jpeg" alt="Taha Hasan Kubulan fotoğraf 5" loading="lazy" />
+          <span class="gallery-overlay"><span>05</span></span>
+        </button>
+
+        <button class="gallery-item" data-src="WhatsApp%20Image%202026-12-18%20at%2017.33.29%20(3).jpeg" data-caption="THK — 06">
+          <img src="WhatsApp%20Image%202026-12-18%20at%2017.33.29%20(3).jpeg" alt="Taha Hasan Kubulan fotoğraf 6" loading="lazy" />
+          <span class="gallery-overlay"><span>06</span></span>
+        </button>
+
+        <button class="gallery-item" data-src="WhatsApp%20Image%202026-12-18%20at%2017.33.29%20(4).jpeg" data-caption="THK — 07">
+          <img src="WhatsApp%20Image%202026-12-18%20at%2017.33.29%20(4).jpeg" alt="Taha Hasan Kubulan fotoğraf 7" loading="lazy" />
+          <span class="gallery-overlay"><span>07</span></span>
+        </button>
+
+        <button class="gallery-item" data-src="WhatsApp%20Image%202026-12-18%20at%2017.33.29%20(5).jpeg" data-caption="THK — 08">
+          <img src="WhatsApp%20Image%202026-12-18%20at%2017.33.29%20(5).jpeg" alt="Taha Hasan Kubulan fotoğraf 8" loading="lazy" />
+          <span class="gallery-overlay"><span>08</span></span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="brand-mark">THK</span>
+      <p>Taha Hasan Kubulan &bull; İsrail Milli Basketbol U15</p>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Kapat">&times;</button>
+    <button class="lightbox-nav prev" id="lightboxPrev" aria-label="Önceki">&#10094;</button>
+    <figure class="lightbox-content">
+      <img id="lightboxImg" src="" alt="" />
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+    <button class="lightbox-nav next" id="lightboxNext" aria-label="Sonraki">&#10095;</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
